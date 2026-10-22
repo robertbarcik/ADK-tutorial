@@ -64,6 +64,10 @@ cp .env.example .env
 jupyter notebook notebooks/
 ```
 
+### A note on pinned versions (added 2026-10-22)
+
+`requirements.txt` and every notebook's pip cell pin exact versions (`litellm==1.85.7`, `google-adk==2.7.1`, …). This matters beyond reproducibility. The `litellm` library this course depends on shipped malicious releases twice in 2026: versions 1.82.7 and 1.82.8 on 2026-03-24, and 1.107.0 on 2026-10-21, each live for a few hours before PyPI pulled them (details in [LiteLLM's incident report](https://docs.litellm.ai/blog/security-incident-oct-21-2026)). The versions pinned here were published outside those windows and are unaffected, and no course material installs `litellm` unpinned. If you set up the packages your own way, keep the pins, or at least avoid the versions above. Module 04 of the textbook tells the longer story.
+
 ### Open the textbook
 
 Single-page HTML booklet, 14 chapters (introduction plus one per module):

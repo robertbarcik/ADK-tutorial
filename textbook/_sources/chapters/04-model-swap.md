@@ -31,6 +31,8 @@ ADK Agent
 
 Small overhead. One very real catch: **the translation is version-sensitive**. Bump `google-adk` independently of `litellm` and the shapes of tool-call payloads can drift — adk-python issues #3713 and #4367 in early 2026 were exactly this, with `litellm ≥ 1.81.3` sending a `responseJsonSchema` field that the older ADK wrapper wasn't expecting. The fix was to pin both versions together in `requirements.txt`. Bump them as a pair, never one alone.
 
+The second catch is bigger than drift. A translation layer that reaches thousands of machines is a supply-chain target, and LiteLLM was hit twice in 2026. On March 24, versions 1.82.7 and 1.82.8 reached PyPI after a maintainer account takeover. On October 21, the release pipeline itself was hijacked and shipped 1.107.0 with a credential stealer that ran on every Python start — no `import litellm` needed. Each window lasted a few hours before the releases were pulled; every version outside those windows is clean, including this course's pin, and Google capped ADK's own dependency below the bad release the same day. An unpinned `pip install litellm` on either morning would have installed the malware. So the exact pin in `requirements.txt` is a security control, not tidiness: a pinned install can only ever fetch the version you checked. Move the pin on purpose, a few days behind the newest release, after reading the project's security advisories.
+
 ## The OpenRouter model-string convention
 
 OpenRouter is a meta-provider. It routes your request to the actual vendor behind a single billing account and a single API key. Five provider keys becomes one OpenRouter key; per-token prices are within about 5% of hitting the providers direct.
