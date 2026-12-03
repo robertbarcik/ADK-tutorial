@@ -9,6 +9,15 @@ The course runs on the **ADK 2.x line** (`google-adk==2.7.1` pinned in `requirem
 
 ---
 
+## Languages
+
+The notebooks are written in English. The whole course is also available in two translations: the explanations and the code comments are translated, while the code, the prompts and the saved outputs stay exactly as in the English original.
+
+- 🇨🇿 **Čeština:** [`translations/cs/`](translations/cs/)
+- 🇸🇰 **Slovenčina:** [`translations/sk/`](translations/sk/)
+
+Each translated notebook has its own "Open in Colab" badge. The translations were made with AI (Claude) and checked automatically so that only comments changed in the code; where a phrase is unclear, the English original decides.
+
 ## Two ways to take the course
 
 ### ⚡ Quick path — 2 to 2½ hours
