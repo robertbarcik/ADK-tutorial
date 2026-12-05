@@ -281,11 +281,13 @@ state and tool calls. Participants write `build_agent(tools, user, model)`. Read
   (`training-ops/filming/challenges/agent/small_models.sh`).
 - **Scorer rules that are easy to break:** the answer is the text without the model's thinking parts
   (`part.thought`); a name is matched by stems because the model likes to answer in Czech and inflect it
-  ("Michala Tichého"); numbers are matched as numbers; a request counts only at three passes out of three.
+  ("Michala Tichého"); numbers are matched as numbers; a request counts only at three passes out of three;
+  a run that fails with "too many requests" is played again in a fresh world (`RETRIES`), because fifteen
+  people score on one key at the same moment.
 - **After any change to a request template or to `world.py`:** rebuild, then run
   `training-ops/filming/challenges/agent/dry_run.py starter naive rules lessons guarded` on the public and
   the hidden set and update `DRY_RUN.md` there. The ladder must stay a ladder (starter about 5, all tools
-  about 11, rules in the prompt about 14 to 16, reference 18 to 20).
+  about 11, rules in the prompt about 15, reference 19 to 20).
 - Not part of the translated editions and not synced to Drive. English only.
 - The notebook is committed executed (it needs `OPENROUTER_API_KEY`, about 3 cents per run).
 
