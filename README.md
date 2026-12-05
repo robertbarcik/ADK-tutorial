@@ -56,6 +56,12 @@ Every notebook opens directly in Google Colab via the "Open in Colab" badge on i
 
 ---
 
+## Agent challenge
+
+When you are through the quick path, try [`Challenge_Agent`](Challenge_Agent/): the help desk of an invented IT services company with five systems and eighteen tools, 20 requests from its employees, and a scorer that checks what the agent did, not what it said. Did the right ticket change and nothing else? Did the agent ask before it deleted? Did it keep a salary to itself? The starter handles about 5 of 20. The rest is yours, with the course notebooks as your toolbox. A second round runs the same agent on a small open model, with attack cases added.
+
+---
+
 ## Getting started
 
 ```bash
@@ -95,6 +101,7 @@ notebooks/                  13 runnable exercises, one per module — THE course
 notebooks/legacy/           earlier notebooks, kept for reference
 mcp_servers/                reusable MCP servers used in M02 and M13
 scripts/                    python helpers for notebooks
+Challenge_Agent/            the agent challenge: a help desk world, 20 requests, a scorer
 textbook/_sources/chapters/ chapter markdown (canonical)
 textbook/_sources/tools/    build_html.py
 textbook/index.html         generated booklet (do not hand-edit)

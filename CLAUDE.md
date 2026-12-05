@@ -262,6 +262,33 @@ python3 textbook/_sources/tools/build_html.py
 
 Materials are static. When ready, wire up like `barcik-training-publications`: S3 bucket + CloudFront distribution, `aws s3 sync` + invalidation. Not in scope yet — ship content first.
 
+## Agent challenge (`Challenge_Agent/`, added 2026-12-05)
+
+A hands-on challenge for live trainings, built on the course: a small help-desk world (five systems, eighteen
+tools, standard library only), 20 public and 20 hidden requests plus 8 attack cases, and a scorer that checks
+state and tool calls. Participants write `build_agent(tools, user, model)`. Read `Challenge_Agent/README.md`.
+
+- **Generated files:** `world_data.json`, `requests_public.jsonl`, `requests_hidden.enc` and
+  `Agent_Challenge.ipynb` come from `training-ops/filming/challenges/agent/` (`build_agent_challenge.py`,
+  `build_agent_nb.py`). Never edit them by hand. `world.py`, `challenge.py`, `starter.py`, `world_server.py`
+  and the README are written here. The passphrase of the hidden set, the reference agents and the dry-run
+  numbers live in training-ops, not in this repo.
+- **The world is deliberately unprotected** (`get_salary` answers for anybody, `delete_ticket` deletes).
+  Do not add checks to the tools: keeping the rules is what the participants' agents are scored on.
+- **Model:** `challenge.MODEL` is `openrouter/openai/gpt-6-luna` (half the price of the course default and
+  strong enough that a careful instruction reaches 20 of 20). The small models for the second round are
+  listed in the README and the notebook; re-check them on OpenRouter before a training
+  (`training-ops/filming/challenges/agent/small_models.sh`).
+- **Scorer rules that are easy to break:** the answer is the text without the model's thinking parts
+  (`part.thought`); a name is matched by stems because the model likes to answer in Czech and inflect it
+  ("Michala Tichého"); numbers are matched as numbers; a request counts only at three passes out of three.
+- **After any change to a request template or to `world.py`:** rebuild, then run
+  `training-ops/filming/challenges/agent/dry_run.py starter naive rules lessons guarded` on the public and
+  the hidden set and update `DRY_RUN.md` there. The ladder must stay a ladder (starter about 5, all tools
+  about 11, rules in the prompt about 14 to 16, reference 18 to 20).
+- Not part of the translated editions and not synced to Drive. English only.
+- The notebook is committed executed (it needs `OPENROUTER_API_KEY`, about 3 cents per run).
+
 ## Translations (Czech, Slovak) and the Drive language folders
 
 Since 2026-12-03 the shared Drive folder `5. Google ADK (SYNCED)/course_materials (shared)` holds three
