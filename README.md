@@ -51,6 +51,7 @@ Quick-path modules are marked with **⚡** in the notebooks' first cell and in t
 | M11 | Google Search grounding, long context, context caching | Google AI Studio |
 | M12 | Thinking budgets | Google AI Studio |
 | M13 | A2A protocol — agent-to-agent | OpenRouter |
+| 14 | Side step: why ADK? The same small agent in ADK, OpenAI Agents SDK, AWS Strands, LangGraph and Claude Agent SDK, where each maker tries to keep you, and the case against ADK | OpenRouter |
 
 Every notebook opens directly in Google Colab via the "Open in Colab" badge on its first cell — no local setup needed to read along, since each is committed executed with outputs already in place.
 
@@ -97,7 +98,7 @@ open textbook/index.html
 ## Repository layout
 
 ```
-notebooks/                  13 runnable exercises, one per module — THE course
+notebooks/                  13 runnable exercises, one per module — THE course (plus notebook 14, a comparison with other frameworks)
 notebooks/legacy/           earlier notebooks, kept for reference
 mcp_servers/                reusable MCP servers used in M02 and M13
 scripts/                    python helpers for notebooks

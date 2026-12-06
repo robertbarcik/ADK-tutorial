@@ -291,6 +291,25 @@ state and tool calls. Participants write `build_agent(tools, user, model)`. Read
 - Not part of the translated editions and not synced to Drive. English only.
 - The notebook is committed executed (it needs `OPENROUTER_API_KEY`, about 3 cents per run).
 
+## Notebook 14: "Why ADK?" framework comparison (added 2026-12-06)
+
+`notebooks/14_why_adk_comparison.ipynb` is a side step, not a module and not filmed: the same help desk
+agent in ADK, OpenAI Agents SDK, AWS Strands, LangGraph and Claude Agent SDK on one OpenRouter key, where
+each maker tries to keep you, three "will it last" questions, and the case against ADK.
+
+- **Generated.** Builder, the tested scripts and the dated list of facts with sources live in
+  `training-ops/filming/adk/why_adk/` (`build_why_adk_nb.py`, `src/`, `FACTS.md`, `CLAUDE_VERDICT.md`).
+  Never edit the notebook by hand.
+- **Every framework runs as a script in its own `uv` environment** (`!uv run --with ...`), not in the
+  kernel: the newest ADK and the newest Strands cannot be installed together, and the notebook shows it.
+  The scripts are written into `notebooks/compare/` at run time (gitignored). Delete that folder after
+  executing, before a drive-push.
+- **It is a dated photograph** (6 December 2026). Versions, download numbers, defaults and dates of
+  shutdowns must be re-checked against `FACTS.md` before a training; a re-run alone does not refresh them.
+- The Claude Agent SDK cell starts the Claude Code program. The script points it at OpenRouter and at an
+  empty settings folder, so it never uses a personal Claude login. Keep those four environment lines.
+- Not yet in the translated editions (`nbtr.py status` shows it as missing).
+
 ## Translations (Czech, Slovak) and the Drive language folders
 
 Since 2026-12-03 the shared Drive folder `5. Google ADK (SYNCED)/course_materials (shared)` holds three

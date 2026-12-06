@@ -88,3 +88,6 @@ textbook/_sources/output/
 # Derived from archive/scripted-voiceover/slides/module-*/index.html; re-generating takes ~45 seconds.
 # Uncomment the next line to commit them alongside the source decks.
 archive/scripted-voiceover/slides-jpg/
+
+# Scratch scripts that notebook 14 (framework comparison) writes when it runs
+notebooks/compare/
