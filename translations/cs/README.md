@@ -11,6 +11,7 @@ Tato složka obsahuje materiály kurzu **Google ADK** s notebooky přeloženými
 
 ## Notebooky
 
+- `Challenge_Agent/Agent_Challenge_CESTINA.ipynb`
 - `notebooks/01_mental_model_CORE_CESTINA.ipynb`
 - `notebooks/02_tools_CORE_CESTINA.ipynb`
 - `notebooks/03_sessions_state_CESTINA.ipynb`
@@ -24,6 +25,7 @@ Tato složka obsahuje materiály kurzu **Google ADK** s notebooky přeloženými
 - `notebooks/11_gemini_grounding_caching_CESTINA.ipynb`
 - `notebooks/12_thinking_budgets_CESTINA.ipynb`
 - `notebooks/13_a2a_protocol_CESTINA.ipynb`
+- `notebooks/14_why_adk_comparison_CESTINA.ipynb`
 
 ## Jak notebooky spustit
 

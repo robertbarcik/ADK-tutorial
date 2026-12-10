@@ -11,6 +11,7 @@ Tento priečinok obsahuje materiály kurzu **Google ADK** s notebookmi preložen
 
 ## Notebooky
 
+- `Challenge_Agent/Agent_Challenge_SLOVENCINA.ipynb`
 - `notebooks/01_mental_model_CORE_SLOVENCINA.ipynb`
 - `notebooks/02_tools_CORE_SLOVENCINA.ipynb`
 - `notebooks/03_sessions_state_SLOVENCINA.ipynb`
@@ -24,6 +25,7 @@ Tento priečinok obsahuje materiály kurzu **Google ADK** s notebookmi preložen
 - `notebooks/11_gemini_grounding_caching_SLOVENCINA.ipynb`
 - `notebooks/12_thinking_budgets_SLOVENCINA.ipynb`
 - `notebooks/13_a2a_protocol_SLOVENCINA.ipynb`
+- `notebooks/14_why_adk_comparison_SLOVENCINA.ipynb`
 
 ## Ako notebooky spustiť
 

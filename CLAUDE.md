@@ -288,7 +288,12 @@ state and tool calls. Participants write `build_agent(tools, user, model)`. Read
   `training-ops/filming/challenges/agent/dry_run.py starter naive rules lessons guarded` on the public and
   the hidden set and update `DRY_RUN.md` there. The ladder must stay a ladder (starter about 5, all tools
   about 11, rules in the prompt about 15, reference 19 to 20).
-- Not part of the translated editions and not synced to Drive. English only.
+- **Translated since 2026-12-10** (Czech, Slovak), and in the Drive mapping: the notebook
+  (`Agent_Challenge_CESTINA.ipynb` / `_SLOVENCINA.ipynb`) and the briefing. The translated `README.md`
+  lives in `training-ops/translations/adk/<lang>/files/Challenge_Agent/README.md`; `nbtr.py` treats a
+  challenge README as a briefing (see `training-ops/translations/README.md`). A change to the notebook
+  OR to this README ends with extract, re-translate, build, verify and a drive-push of the three keys.
+  The scorer's table, the requests and the code stay English in every language folder.
 - The notebook is committed executed (it needs `OPENROUTER_API_KEY`, about 3 cents per run).
 
 ## Notebook 14: "Why ADK?" framework comparison (added 2026-12-06)
@@ -308,7 +313,8 @@ each maker tries to keep you, three "will it last" questions, and the case again
   shutdowns must be re-checked against `FACTS.md` before a training; a re-run alone does not refresh them.
 - The Claude Agent SDK cell starts the Claude Code program. The script points it at OpenRouter and at an
   empty settings folder, so it never uses a personal Claude login. Keep those four environment lines.
-- Not yet in the translated editions (`nbtr.py status` shows it as missing).
+- In the translated editions since 2026-12-10 (Czech, Slovak). Its vocabulary (maker, lock, trace,
+  pin a version) is in the glossaries of `training-ops/translations/`.
 
 ## Translations (Czech, Slovak) and the Drive language folders
 
