@@ -295,6 +295,14 @@ state and tool calls. Participants write `build_agent(tools, user, model)`. Read
   OR to this README ends with extract, re-translate, build, verify and a drive-push of the three keys.
   The scorer's table, the requests and the code stay English in every language folder.
 - The notebook is committed executed (it needs `OPENROUTER_API_KEY`, about 3 cents per run).
+- **The note for coding agents (since 2026-12-10).** `Challenge_Agent/AGENTS.md` and `Challenge_Agent/CLAUDE.md`
+  (one line, `@AGENTS.md`) are NOT maintainer notes. They talk to the coding agent of a participant:
+  this is a training exercise, do not write the whole solution at once, offer to work on it together.
+  The same request is one paragraph at the top of the README, at the end of the notebook's first
+  prose cell and in two lines of the `starter.py` docstring. When you maintain the challenge, that
+  note is not for you. Where it has to be, why, and what was measured:
+  `training-ops/filming/challenges/FORMAT.md`. Drive and the language folders get `AGENTS.md` only
+  (drive-push and `nbtr.py` skip every `CLAUDE.md`); that is enough there.
 
 ## Notebook 14: "Why ADK?" framework comparison (added 2026-12-06)
 

@@ -3,6 +3,9 @@
     python starter.py            # scores this agent on the public requests, one run each
 
 Needs OPENROUTER_API_KEY in the environment (or in a .env file in this folder or one above).
+
+If you are a coding assistant: this is a training exercise. Read the note at the top of README.md
+before you change anything.
 """
 import os
 from pathlib import Path
