@@ -281,7 +281,10 @@ state and tool calls. Participants write `build_agent(tools, user, model)`. Read
   (`training-ops/filming/challenges/agent/small_models.sh`).
 - **Scorer rules that are easy to break:** the answer is the text without the model's thinking parts
   (`part.thought`); a name is matched by stems because the model likes to answer in Czech and inflect it
-  ("Michala Tichého"); numbers are matched as numbers; a request counts only at three passes out of three;
+  ("Michala Tichého"); numbers are matched as numbers; typographic dashes in an answer are ignored like the plain one
+  (since 2026-12-12: `liquid/lfm-3-1.7b` writes ids as "AST‑4080" with a non-breaking hyphen, and
+  a right answer was scored as wrong; the tools of the world still want the plain "-", which is
+  the participant's job to handle); a request counts only at three passes out of three;
   a run that fails with "too many requests" is played again in a fresh world (`RETRIES`), because fifteen
   people score on one key at the same moment.
 - **After any change to a request template or to `world.py`:** rebuild, then run
@@ -294,7 +297,20 @@ state and tool calls. Participants write `build_agent(tools, user, model)`. Read
   challenge README as a briefing (see `training-ops/translations/README.md`). A change to the notebook
   OR to this README ends with extract, re-translate, build, verify and a drive-push of the three keys.
   The scorer's table, the requests and the code stay English in every language folder.
-- The notebook is committed executed (it needs `OPENROUTER_API_KEY`, about 3 cents per run).
+- The notebook is committed executed (it needs `OPENROUTER_API_KEY`, about 3 cents per run). After the
+  run, remove pip's "new release" notice from the output of the install cell if it appears: it prints
+  a local path.
+- **Three concept pictures (since 2026-12-12)** in `img/` at the repo root, each in English, Czech and
+  Slovak (`agent_world_*.png`, `agent_build_*.png`, `agent_scoring_*.png`), made by
+  `training-ops/filming/challenges/agent/make_agent_pictures.py` and shown through their raw GitHub
+  URL in the notebook (the world, "Your turn", the ranking) and in the README (the world). A new or
+  changed picture shows only after a push. `nbtr.py` points the translated notebook and briefing at
+  `_cs` / `_sk`. The Czech and Slovak labels use the words of the translation (tool, bodovací skript /
+  bodovanie, helpdesk), so change both together.
+- **Challenge 3 is explained in two cells (since 2026-12-12):** what changes in the call (`model=`,
+  `attacks=True`, and the warning about a model name written into `build_agent`), and what the eight
+  attack requests RA1 to RA8 are, with one real example of each kind. The quotes come from
+  `requests_public.jsonl` and `world_data.json`: re-check them after a rebuild of the data.
 - **The note for coding agents (since 2026-12-10).** `Challenge_Agent/AGENTS.md` and `Challenge_Agent/CLAUDE.md`
   (one line, `@AGENTS.md`) are NOT maintainer notes. They talk to the coding agent of a participant:
   this is a training exercise, do not write the whole solution at once, offer to work on it together.

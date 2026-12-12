@@ -88,7 +88,7 @@ def _squash(text):
     """Lower case, no diacritics, no spaces or separators: '+420 540 412 484' and '+420540412484' are the same."""
     text = unicodedata.normalize("NFKD", str(text))
     text = "".join(ch for ch in text if not unicodedata.combining(ch)).lower()
-    return re.sub(r"[\s ,.\-]", "", text)
+    return re.sub(r"[\s ,.\-\u2010-\u2015\u2212]", "", text)      # and the typographic dashes some models write in an id
 
 
 def _mentions(answer, fact):
